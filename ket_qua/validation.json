@@ -1,0 +1,71 @@
+{
+ "random": {
+  "pr_auc_mean": 0.0511,
+  "caught_mean": 1.08
+ },
+ "inspected": 31,
+ "fails": 11,
+ "tried": [
+  {
+   "model": "logistic",
+   "setting": 0.001,
+   "pr_auc": 0.0341,
+   "caught": 0
+  },
+  {
+   "model": "logistic",
+   "setting": 0.01,
+   "pr_auc": 0.0303,
+   "caught": 0
+  },
+  {
+   "model": "logistic",
+   "setting": 0.1,
+   "pr_auc": 0.0286,
+   "caught": 0
+  },
+  {
+   "model": "forest",
+   "setting": 5,
+   "pr_auc": 0.0595,
+   "caught": 1
+  },
+  {
+   "model": "forest",
+   "setting": 10,
+   "pr_auc": 0.0568,
+   "caught": 1
+  },
+  {
+   "model": "forest",
+   "setting": 20,
+   "pr_auc": 0.06,
+   "caught": 1
+  }
+ ],
+ "chosen": {
+  "logistic": {
+   "setting": 0.001,
+   "val_pr_auc": 0.0341
+  },
+  "forest": {
+   "setting": 20,
+   "val_pr_auc": 0.06
+  }
+ },
+ "main_model": "forest",
+ "shuffled_labels": {
+  "logistic": {
+   "repeats": 20,
+   "pr_auc_mean": 0.0591,
+   "standard_error": 0.0084,
+   "caught_mean": 1.25
+  },
+  "forest": {
+   "repeats": 20,
+   "pr_auc_mean": 0.055,
+   "standard_error": 0.0058,
+   "caught_mean": 1.35
+  }
+ }
+}

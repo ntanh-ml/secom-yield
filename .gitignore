@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+*.db-journal
+.DS_Store
+Thumbs.db
+# keep the original download even when a parent folder ignores zip files
+!du_lieu/goc/secom.zip

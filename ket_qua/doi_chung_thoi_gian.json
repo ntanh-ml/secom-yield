@@ -1,0 +1,35 @@
+{
+ "products": 940,
+ "fails": 76,
+ "inspected": 94,
+ "random_order": {
+  "pr_auc_mean": 0.0872,
+  "caught_mean": 7.6
+ },
+ "logistic": {
+  "random_folds": {
+   "pr_auc_mean": 0.1558,
+   "pr_auc_min": 0.1424,
+   "pr_auc_max": 0.1737,
+   "caught_mean": 18.0
+  },
+  "time_blocks": {
+   "pr_auc": 0.1229,
+   "caught": 14,
+   "p_pr_auc": 0.0075
+  }
+ },
+ "forest": {
+  "random_folds": {
+   "pr_auc_mean": 0.1929,
+   "pr_auc_min": 0.1712,
+   "pr_auc_max": 0.2153,
+   "caught_mean": 20.2
+  },
+  "time_blocks": {
+   "pr_auc": 0.1776,
+   "caught": 19,
+   "p_pr_auc": 0.0005
+  }
+ }
+}

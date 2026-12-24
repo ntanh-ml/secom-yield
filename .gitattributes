@@ -1,0 +1,2 @@
+# keep the original UCI files byte for byte (no line-ending conversion)
+du_lieu/goc/* -text

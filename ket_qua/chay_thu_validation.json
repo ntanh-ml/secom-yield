@@ -1,0 +1,168 @@
+{
+ "products": 313,
+ "fails": 11,
+ "inspected": 31,
+ "main_model": "forest",
+ "chart_sensor": 59,
+ "random": {
+  "pr_auc_mean": 0.0511,
+  "pr_auc_95th_percentile": 0.1056,
+  "caught_mean": 1.08
+ },
+ "rankings": {
+  "logistic": {
+   "pr_auc": 0.0341,
+   "pr_auc_95": [
+    0.0174,
+    0.0554
+   ],
+   "p_pr_auc": 0.7898,
+   "caught": 0,
+   "caught_95": [
+    0.0,
+    0.0
+   ],
+   "p_caught": 1.0,
+   "verdict": "cannot be told apart from random"
+  },
+  "forest": {
+   "pr_auc": 0.06,
+   "pr_auc_95": [
+    0.0274,
+    0.1132
+   ],
+   "p_pr_auc": 0.2163,
+   "caught": 1,
+   "caught_95": [
+    0.0,
+    4.0
+   ],
+   "p_caught": 0.6895,
+   "verdict": "cannot be told apart from random"
+  },
+  "chart": {
+   "pr_auc": 0.0404,
+   "pr_auc_95": [
+    0.0182,
+    0.0814
+   ],
+   "p_pr_auc": 0.5787,
+   "caught": 2,
+   "caught_95": [
+    0.0,
+    4.0
+   ],
+   "p_caught": 0.2885,
+   "verdict": "cannot be told apart from random"
+  }
+ },
+ "main_minus_chart_pr_auc_95": [
+  -0.0097,
+  0.0566
+ ],
+ "main_against_chart": "cannot tell which is better",
+ "forest_20_seeds": {
+  "pr_auc": [
+   0.0549,
+   0.0724
+  ],
+  "caught": [
+   1,
+   3
+  ]
+ },
+ "chart": {
+  "limits": {
+   "center": 5.4448,
+   "sigma": 6.9013,
+   "mr_bar": 7.7847,
+   "lcl": -15.2591,
+   "ucl": 26.1488,
+   "mr_ucl": 25.4326
+  },
+  "train": {
+   "products": 940,
+   "I_alarms": 50,
+   "MR_alarms": 45,
+   "alarms": 79,
+   "fails_in_alarms": 8,
+   "fails": 76,
+   "expected_by_chance": 6.39
+  },
+  "validation": {
+   "products": 313,
+   "I_alarms": 0,
+   "MR_alarms": 0,
+   "alarms": 0,
+   "fails_in_alarms": 0,
+   "fails": 11,
+   "expected_by_chance": 0.0
+  }
+ },
+ "sensors": [
+  {
+   "sensor": 59,
+   "z_train": 4.63,
+   "z_later": -0.14,
+   "p_later": 0.5576,
+   "q_later": 0.6778,
+   "seen_again": false
+  },
+  {
+   "sensor": 477,
+   "z_train": 3.79,
+   "z_later": 0.21,
+   "p_later": 0.417,
+   "q_later": 0.6778,
+   "seen_again": false
+  },
+  {
+   "sensor": 197,
+   "z_train": 3.77,
+   "z_later": -0.46,
+   "p_later": 0.6778,
+   "q_later": 0.6778,
+   "seen_again": false
+  },
+  {
+   "sensor": 469,
+   "z_train": 3.74,
+   "z_later": -0.44,
+   "p_later": 0.6707,
+   "q_later": 0.6778,
+   "seen_again": false
+  },
+  {
+   "sensor": 333,
+   "z_train": 3.72,
+   "z_later": -0.21,
+   "p_later": 0.5837,
+   "q_later": 0.6778,
+   "seen_again": false
+  },
+  {
+   "sensor": 205,
+   "z_train": 3.71,
+   "z_later": 0.16,
+   "p_later": 0.4351,
+   "q_later": 0.6778,
+   "seen_again": false
+  },
+  {
+   "sensor": 341,
+   "z_train": 3.41,
+   "z_later": 0.29,
+   "p_later": 0.3866,
+   "q_later": 0.6778,
+   "seen_again": false
+  },
+  {
+   "sensor": 21,
+   "z_train": 3.38,
+   "z_later": 0.69,
+   "p_later": 0.2465,
+   "q_later": 0.6778,
+   "seen_again": false
+  }
+ ]
+}
