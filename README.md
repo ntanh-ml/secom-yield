@@ -1,6 +1,6 @@
 # SECOM 良率分析：多檢查 10%，模型比隨機抽查好嗎？
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![tests](https://github.com/ntanh-ml/secom-yield/actions/workflows/tests.yml/badge.svg)](https://github.com/ntanh-ml/secom-yield/actions/workflows/tests.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 **繁體中文** · [English](#english)
 
@@ -144,7 +144,7 @@ McCann, M. & Johnston, A. (2008). *SECOM* [Dataset]. UCI Machine Learning Reposi
 2. University of York, [Factors useful in the Construction of Control Charts](https://www.york.ac.uk/depts/maths/histstat/tables/controlfactors.pdf)（n = 2；單元測試用公式重新計算）
 3. 同週比較用 van Elteren 檢定，多重檢定用 Benjamini–Hochberg。沒有直接查閱原論文；程式用 SciPy、模擬和手算例子核對。
 
-管制圖的基本公式和規則，見同系列的 SPC + SQL 專案（模擬資料）。
+管制圖的基本公式和規則，見同系列的 [SPC + SQL 專案](https://github.com/ntanh-ml/spc-sql)（模擬資料）。
 
 ## AI 協助
 
